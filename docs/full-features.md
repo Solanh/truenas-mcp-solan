@@ -63,6 +63,7 @@ This document provides a comprehensive list of all available MCP tools for TrueN
 - **get_app_lifecycle_log** - Read and filter `/var/log/app_lifecycle.log` for failed app operations (read-only, requires `FULL_ADMIN`)
 - **get_app_container_logs** - Return a bounded, sanitized stdout/stderr tail for a selected app container
 - **wait_for_app_container_log** - Wait for a literal log marker with a bounded timeout and structured match state
+- **get_app_image_details** - Inspect per-container configured image references, matched local image IDs, repo digests, image created timestamps, and OCI labels / start times when exposed by middleware (read-only)
 - **search_app_catalog** - Search TrueNAS app catalog by name, category, or keyword
   - Search across all catalog trains (stable, enterprise, community)
   - Filter by category (media, productivity, database, etc.)

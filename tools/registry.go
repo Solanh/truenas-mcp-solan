@@ -1904,6 +1904,7 @@ Returns task_id for tracking progress with tasks_get.
 	registerCustomAppTools(r)
 	registerAppContainerStatus(r)
 	registerContainerLogTools(r)
+	registerAppImageInspectionTools(r)
 	registerRegistryTools(r)
 	registerFilesystemTools(r)
 	registerNetworkQueryTools(r)
